@@ -4,13 +4,18 @@
 
 # Phone at 1% — The Funniest Excuse
 
-Entry (see `entry.txt`):
+The entry (`entry.txt`) is the phone's own farewell note:
 
-> I'm your phone, dying at 1%: you filmed 47 minutes of your cat sleeping, then opened Maps for a place 200 metres away. I choose peace. Bye.
+> I'm your phone at 1%: you filmed your cat sleeping for 47 minutes, then asked Maps for a place 200 metres away. I choose peace. Bye.
 
-- Character count: 139 / 140 maximum
-- Spec compliance: one funny English line of at most 140 characters, first-person phone voice excusing dying at 1% battery, with concrete blame details and the punchline in the back half; no title or surrounding quotes.
-- Run: `python3 main.py` (writes `entry.txt` to `$MAKEFUN_OUTPUT_DIR`, or `/output` if unset).
+Why it works: the blame is specific (a 47-minute cat video, directions
+to somewhere 200 metres away) and the punchline is the phone choosing
+to die rather than help again.
+
+- Format: one English line, 132/140 characters, no title or quotes.
+  `main.py` re-checks the limit on every run before writing anything.
+- Run: `python3 main.py` — validates the line, then writes `entry.txt`
+  to `$MAKEFUN_OUTPUT_DIR` (or `/output` when unset).
 - Competition: `u-kiencx-phone-at-1-the-funniest-excuse-a2e7f02a`
 - Deadline: 2026-12-26 16:03 CST · $2 / 1 place
 - Status: built locally only; not submitted.
